@@ -1,0 +1,32 @@
+{
+  "name": "newvilla-react",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "download:theme": "node scripts/downloadTheme.cjs",
+    "download:theme:advanced": "node scripts/downloadThemeAdvanced.cjs",
+    "download:theme:interactive": "node scripts/downloadThemeWeb.cjs",
+    "download:help": "node scripts/downloadTheme.cjs --help"
+  },
+  "dependencies": {
+    "aos": "^2.3.4",
+    "bootstrap": "^5.3.0",
+    "glightbox": "^3.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0",
+    "swiper": "^12.1.3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "extract-zip": "^2.0.1",
+    "tar": "^7.5.13",
+    "vite": "^8.0.3"
+  }
+}
